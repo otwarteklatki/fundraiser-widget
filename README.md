@@ -24,6 +24,7 @@ Kody i przypisane osoby są zdefiniowane w pliku `script.js` w obiekcie `FUNDRAI
 - `k689` – Natalia Cieciuch
 - `k1262` – Wiktoria Oponecka
 - `k1281` – Zuzanna Zalewska
+- `k1297` – Ewa Gajda
 
 ## Wdrożenie
 

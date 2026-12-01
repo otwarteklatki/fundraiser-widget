@@ -18,6 +18,7 @@ const FUNDRAISERS = {
   k689: "Natalia Cieciuch",
   k1262: "Wiktoria Oponecka",
   k1281: "Zuzanna Zalewska",
+  k1297: "Ewa Gajda",
 };
 
 const input = document.getElementById("consultantCode");
